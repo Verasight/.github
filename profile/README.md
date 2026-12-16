@@ -18,11 +18,11 @@ Verasight publishes survey research and public data resources.
 
 ## Latest report releases
 
+- [Verasight APHA Omnibus Survey #2026-273](https://github.com/Verasight/verasight-report-2026-273)
 - [Verasight Free Time Survey with Derek Thompson](https://github.com/Verasight/verasight-report-2026-257)
 - [APSA Omnibus Survey #2026-153](https://github.com/Verasight/verasight-report-2026-153)
 - [September Verasight National Survey: Current Events and Prediction Markets](https://github.com/Verasight/verasight-report-2026-243)
 - [AOM Omnibus](https://github.com/Verasight/verasight-report-2026-152)
-- [JSM and Quirk's Omnibus Survey](https://github.com/Verasight/verasight-report-2026-206)
 
 ## Data
 
